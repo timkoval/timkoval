@@ -16,33 +16,33 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 9.18mb of code in 2440 edited files across 348 commits</small>
+                <small>estimation from 9.28mb of code in 2485 edited files across 357 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="185.8726441888348" height="8" fill="#ff5a03"/>
-                    <rect mask="url(#languages-bar)" x="185.8726441888348" y="0" width="179.97176422281038" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="365.84440841164525" y="0" width="22.783859225465903" height="8" fill="#A97BFF"/>
-                    <rect mask="url(#languages-bar)" x="388.62826763711115" y="0" width="20.116489011613226" height="8" fill="#7e7eff"/>
-                    <rect mask="url(#languages-bar)" x="408.7447566487244" y="0" width="16.030998639537536" height="8" fill="#DA5B0B"/>
-                    <rect mask="url(#languages-bar)" x="424.7757552882619" y="0" width="15.444632119620547" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="440.22038740788247" y="0" width="11.557812456478189" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="451.77819986436066" y="0" width="8.22180013563939" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="183.7121390374662" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="183.7121390374662" y="0" width="183.38991827682867" height="8" fill="#ff5a03"/>
+                    <rect mask="url(#languages-bar)" x="367.1020573142948" y="0" width="22.47953215290811" height="8" fill="#A97BFF"/>
+                    <rect mask="url(#languages-bar)" x="389.5815894672029" y="0" width="19.847790361816326" height="8" fill="#7e7eff"/>
+                    <rect mask="url(#languages-bar)" x="409.42937982901924" y="0" width="15.816870434220352" height="8" fill="#DA5B0B"/>
+                    <rect mask="url(#languages-bar)" x="425.2462502632396" y="0" width="15.238336090787879" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="440.4845863540275" y="0" width="11.403433200740839" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="451.8880195547683" y="0" width="8.111980445231643" height="8" fill="#3178c6"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
-                    <div class="field center no-wrap language">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                            <path fill="#ff5a03" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-                        </svg>
-                        Astro
-                    </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                             <path fill="#dea584" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
                         Rust
+                    </div>
+                    <div class="field center no-wrap language">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                            <path fill="#ff5a03" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                        </svg>
+                        Astro
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
